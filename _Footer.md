@@ -1,0 +1,2 @@
+Hola mi nombre es Patricia Torres, soy Analista de Sistemas, recibida en la UNLP, me desempeño como desarrolladora java, en un Centro de Cómputos en la Administración Publica Provincial. Me dedico a la Informática desde año 1984, es apasionante, y deseo mantenerme actualizada lo mas posible.
+El objetivo es ampliar los conocimientos para aplicar en mi trabajo. 
