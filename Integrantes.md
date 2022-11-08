@@ -6,4 +6,4 @@ En esta pagina vamos a hacer las presentaciones del grupo
 El objetivo es ampliar los conocimientos para aplicar en mi trabajo. 
 
 
--Hola me llamo Virginia Luna ,vivo en Tartagal Salta, soy técnica superior en mantenimiento industrial cursando actualmente la tecnicatura en perforaciones, y este año descubri que lo que realmente me gusta y a lo que quiero dedicarme de lleno en un futuro es a la programación y se que con esfuerzo y constancia lo voy a lograr! 
+- Hola me llamo Virginia Luna ,vivo en Tartagal Salta, soy técnica superior en mantenimiento industrial cursando actualmente la tecnicatura en perforaciones, y este año descubri que lo que realmente me gusta y a lo que quiero dedicarme de lleno en un futuro es a la programación y se que con esfuerzo y constancia lo voy a lograr! 
